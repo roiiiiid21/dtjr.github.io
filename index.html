@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dacoury-Tabley Joseph Romaric — Designer Graphique & Photographe</title>
+<meta name="description" content="Portfolio de Dacoury-Tabley Joseph Romaric, Designer Graphique et Photographe basé à Abidjan, Côte d'Ivoire. 5 ans d'expérience en identité visuelle, print, packaging et photographie.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#080810;--bg2:#0f0f1a;--bg3:#151522;--card:#12121e;
+  --accent:#c9a96e;--accent2:#a07840;--rose:#c96e8e;
+  --text:#f0ede8;--muted:#9090a8;--border:rgba(201,169,110,0.15);
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,sans-serif;overflow-x:hidden}
+
+nav{position:fixed;top:0;width:100%;z-index:100;background:rgba(8,8,16,0.9);backdrop-filter:blur(16px);border-bottom:0.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;padding:1rem 2.5rem}
+.logo-nav{font-size:1rem;font-weight:600;letter-spacing:0.08em;color:var(--accent)}
+.logo-nav span{color:var(--text)}
+nav ul{list-style:none;display:flex;gap:1.8rem}
+nav ul a{color:var(--muted);text-decoration:none;font-size:0.85rem;letter-spacing:0.04em;transition:color 0.2s}
+nav ul a:hover{color:var(--accent)}
+.nav-cta{background:var(--accent2);color:var(--bg)!important;padding:0.4rem 1rem;border-radius:6px;font-weight:600!important}
+.nav-cta:hover{opacity:0.85}
+
+#hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:9rem 2.5rem 5rem;position:relative;overflow:hidden}
+.hero-lines{position:absolute;inset:0;pointer-events:none}
+.hero-lines::before,.hero-lines::after{content:'';position:absolute;background:var(--accent);opacity:0.12}
+.hero-lines::before{width:1px;height:60%;top:10%;left:38%;transform:rotate(-20deg)}
+.hero-lines::after{width:1px;height:40%;bottom:5%;right:20%;transform:rotate(15deg)}
+.hero-inner{max-width:820px;margin:0 auto;width:100%}
+.hero-tag{display:inline-flex;align-items:center;gap:0.5rem;background:rgba(201,169,110,0.08);border:0.5px solid var(--border);color:var(--accent);font-size:0.78rem;padding:0.35rem 1rem;border-radius:999px;margin-bottom:2rem;letter-spacing:0.08em}
+.hero-tag::before{content:'';width:6px;height:6px;background:var(--accent);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.3}}
+h1.hero-title{font-size:clamp(2.8rem,6vw,4.5rem);font-weight:700;line-height:1.05;margin-bottom:1.2rem;letter-spacing:-0.02em}
+h1.hero-title .line2{color:var(--accent)}
+.hero-sub{font-size:1.05rem;color:var(--muted);max-width:520px;line-height:1.8;margin-bottom:1rem}
+.hero-sub strong{color:var(--accent);font-weight:500}
+.hero-desc{font-size:0.92rem;color:var(--muted);max-width:480px;line-height:1.7;margin-bottom:2.8rem;opacity:0.8}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3.5rem}
+.btn-gold{background:var(--accent);color:var(--bg);border:none;padding:0.8rem 2rem;border-radius:8px;font-size:0.92rem;cursor:pointer;font-weight:600;letter-spacing:0.03em;transition:opacity 0.2s}
+.btn-gold:hover{opacity:0.85}
+.btn-ghost{background:transparent;color:var(--accent);border:0.5px solid var(--accent);padding:0.8rem 2rem;border-radius:8px;font-size:0.92rem;cursor:pointer;font-weight:500;transition:background 0.2s}
+.btn-ghost:hover{background:rgba(201,169,110,0.08)}
+.hero-stats{display:flex;gap:2.5rem;flex-wrap:wrap}
+.stat{display:flex;flex-direction:column}
+.stat-num{font-size:2rem;font-weight:700;color:var(--accent);line-height:1}
+.stat-label{font-size:0.75rem;color:var(--muted);letter-spacing:0.06em;margin-top:0.3rem}
+
+section{padding:5rem 2.5rem}
+.section-inner{max-width:860px;margin:0 auto}
+.section-tag{font-size:0.72rem;color:var(--accent);letter-spacing:0.14em;text-transform:uppercase;margin-bottom:0.6rem;display:flex;align-items:center;gap:0.5rem}
+.section-tag::before{content:'';width:20px;height:0.5px;background:var(--accent)}
+h2.sec-title{font-size:2rem;font-weight:600;margin-bottom:0.5rem;letter-spacing:-0.01em}
+.sec-sub{color:var(--muted);margin-bottom:2.5rem;font-size:0.95rem;line-height:1.7}
+
+#about{background:var(--bg2)}
+.about-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:3rem;align-items:start}
+.avatar-box{background:var(--bg3);border:0.5px solid var(--border);border-radius:16px;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.avatar-initials{font-size:5rem;font-weight:700;color:var(--accent);opacity:0.25;letter-spacing:-0.05em;font-family:Georgia,serif}
+.avatar-label{position:absolute;bottom:1.2rem;left:1.2rem;right:1.2rem;background:rgba(8,8,16,0.85);border:0.5px solid var(--border);border-radius:8px;padding:0.8rem 1rem;backdrop-filter:blur(8px)}
+.avatar-label h3{font-size:0.95rem;font-weight:600;color:var(--text)}
+.avatar-label p{font-size:0.78rem;color:var(--accent);margin-top:0.15rem}
+.about-text p{color:var(--muted);line-height:1.8;margin-bottom:1rem;font-size:0.95rem}
+.about-text strong{color:var(--text)}
+.exp-list{margin:1.5rem 0;display:flex;flex-direction:column;gap:0.8rem}
+.exp-item{display:flex;gap:1rem;align-items:flex-start;padding:0.8rem 1rem;background:var(--card);border:0.5px solid var(--border);border-radius:8px}
+.exp-date{font-size:0.72rem;color:var(--accent);white-space:nowrap;font-weight:500;padding-top:2px;min-width:70px}
+.exp-info h4{font-size:0.88rem;font-weight:500;color:var(--text)}
+.exp-info p{font-size:0.78rem;color:var(--muted);margin-top:0.15rem}
+.skills-wrap{display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:1.5rem}
+.skill-tag{background:rgba(201,169,110,0.07);border:0.5px solid rgba(201,169,110,0.25);color:var(--accent);font-size:0.78rem;padding:0.3rem 0.8rem;border-radius:5px}
+
+#projets{background:var(--bg)}
+.proj-filter{display:flex;gap:0.6rem;margin-bottom:2rem;flex-wrap:wrap}
+.filter-btn{background:transparent;border:0.5px solid var(--border);color:var(--muted);padding:0.4rem 1rem;border-radius:6px;font-size:0.82rem;cursor:pointer;transition:all 0.2s}
+.filter-btn.active,.filter-btn:hover{border-color:var(--accent);color:var(--accent);background:rgba(201,169,110,0.06)}
+.proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+.proj-card{background:var(--card);border:0.5px solid var(--border);border-radius:12px;overflow:hidden;transition:border-color 0.2s,transform 0.25s;cursor:pointer}
+.proj-card:hover{border-color:var(--accent);transform:translateY(-5px)}
+.proj-thumb{height:150px;display:flex;align-items:center;justify-content:center;font-size:2.5rem;position:relative;overflow:hidden}
+.proj-thumb-label{position:absolute;bottom:0;left:0;right:0;background:rgba(8,8,16,0.7);backdrop-filter:blur(4px);padding:0.4rem 0.8rem;font-size:0.7rem;color:var(--accent);letter-spacing:0.08em}
+.proj-body{padding:1rem 1.2rem}
+.proj-body h3{font-size:0.92rem;font-weight:500;margin-bottom:0.25rem}
+.proj-body p{font-size:0.78rem;color:var(--muted);line-height:1.6}
+.proj-cat{display:inline-block;margin-top:0.5rem;font-size:0.7rem;color:var(--accent);background:rgba(201,169,110,0.07);padding:0.15rem 0.55rem;border-radius:4px;border:0.5px solid rgba(201,169,110,0.2)}
+
+#services{background:var(--bg2)}
+.srv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.srv-card{background:var(--card);border:0.5px solid var(--border);border-radius:12px;padding:1.5rem 1.2rem;transition:border-color 0.2s,transform 0.2s}
+.srv-card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.srv-icon{width:42px;height:42px;background:rgba(201,169,110,0.1);border:0.5px solid var(--border);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;margin-bottom:1rem}
+.srv-card h3{font-size:0.9rem;font-weight:500;margin-bottom:0.5rem}
+.srv-card p{font-size:0.78rem;color:var(--muted);line-height:1.6}
+
+#contact{background:var(--bg)}
+.contact-box{background:var(--bg2);border:0.5px solid var(--border);border-radius:16px;padding:3rem;text-align:center}
+.contact-box h2{font-size:2rem;font-weight:600;margin-bottom:0.5rem}
+.contact-box p{color:var(--muted);margin-bottom:2.5rem;font-size:0.95rem;line-height:1.7}
+.contact-links{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+.c-link{background:var(--card);border:0.5px solid var(--border);color:var(--text);text-decoration:none;padding:0.75rem 1.4rem;border-radius:8px;font-size:0.85rem;display:flex;align-items:center;gap:0.5rem;transition:border-color 0.2s,color 0.2s}
+.c-link:hover{border-color:var(--accent);color:var(--accent)}
+.c-link-phone{border-color:rgba(201,169,110,0.4);color:var(--accent)}
+.availability{display:inline-flex;align-items:center;gap:0.6rem;background:rgba(34,197,94,0.07);border:0.5px solid rgba(34,197,94,0.25);color:#4ade80;font-size:0.78rem;padding:0.4rem 1rem;border-radius:999px}
+.availability::before{content:'';width:6px;height:6px;background:#4ade80;border-radius:50%;animation:pulse 2s infinite}
+
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:0.78rem;border-top:0.5px solid var(--border)}
+footer span{color:var(--accent)}
+
+@media(max-width:640px){
+  nav{padding:0.8rem 1.2rem}
+  nav ul{gap:1rem}
+  section{padding:3.5rem 1.2rem}
+  .about-grid{grid-template-columns:1fr}
+  h1.hero-title{font-size:2.4rem}
+  .contact-box{padding:2rem 1.2rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo-nav">DTJR<span> / Studio</span></div>
+  <ul>
+    <li><a href="#about">Profil</a></li>
+    <li><a href="#projets">Projets</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="hero">
+  <div class="hero-lines"></div>
+  <div class="hero-inner">
+    <div class="hero-tag">Disponible pour missions &amp; postes</div>
+    <h1 class="hero-title">
+      Designer Graphique<br>
+      <span class="line2">&amp; Photographe.</span>
+    </h1>
+    <p class="hero-sub">
+      <strong>Dacoury-Tabley Joseph Romaric</strong> — Je transforme vos idées en concepts visuels percutants qui captent l'attention et racontent une histoire unique.
+    </p>
+    <p class="hero-desc">Double profil graphiste et photographe, j'offre une vision à 360° sur chaque projet — de la capture de l'image brute à sa mise en page finale.</p>
+    <div class="hero-btns">
+      <button class="btn-gold" onclick="document.querySelector('#projets').scrollIntoView({behavior:'smooth'})">Voir mes projets</button>
+      <button class="btn-ghost" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">Me contacter</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">5+</span><span class="stat-label">ans d'expérience</span></div>
+      <div class="stat"><span class="stat-num">4</span><span class="stat-label">entreprises clientes</span></div>
+      <div class="stat"><span class="stat-num">2</span><span class="stat-label">expertises clés</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-inner">
+    <div class="section-tag">Profil</div>
+    <h2 class="sec-title">À propos</h2>
+    <div class="about-grid">
+      <div>
+        <div class="avatar-box">
+          <div class="avatar-initials">DTJR</div>
+          <div class="avatar-label">
+            <h3>Dacoury-Tabley J. Romaric</h3>
+            <p>Designer Graphique · Photographe</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <p>Avec <strong>5 ans d'expérience dans l'industrie créative</strong>, j'accompagne les marques et les particuliers dans la définition de leur identité visuelle.</p>
+        <p>Mon double profil de <strong>photographe et de graphiste</strong> me permet d'offrir une vision à 360° sur chaque projet — de la capture de l'image brute à sa mise en page finale.</p>
+        <p>Mon objectif est simple : transformer vos idées en concepts visuels percutants qui captent l'attention et racontent une histoire unique.</p>
+        <div class="exp-list">
+          <div class="exp-item">
+            <span class="exp-date">2024–2026</span>
+            <div class="exp-info"><h4>Design Graphique</h4><p>Innov Immobilier · Actuellement</p></div>
+          </div>
+          <div class="exp-item">
+            <span class="exp-date">2023–2024</span>
+            <div class="exp-info"><h4>Photographe &amp; Designer Graphique</h4><p>MCM</p></div>
+          </div>
+          <div class="exp-item">
+            <span class="exp-date">2021–2023</span>
+            <div class="exp-info"><h4>Design Graphique</h4><p>ACIPAC</p></div>
+          </div>
+          <div class="exp-item">
+            <span class="exp-date">2020–2021</span>
+            <div class="exp-info"><h4>Infographiste</h4><p>Cook Africa</p></div>
+          </div>
+        </div>
+        <div class="skills-wrap">
+          <span class="skill-tag">Identité visuelle</span>
+          <span class="skill-tag">Photographie</span>
+          <span class="skill-tag">Packaging</span>
+          <span class="skill-tag">Print &amp; Edition</span>
+          <span class="skill-tag">Réseaux sociaux</span>
+          <span class="skill-tag">Panneaux publicitaires</span>
+          <span class="skill-tag">Adobe Illustrator</span>
+          <span class="skill-tag">Photoshop</span>
+          <span class="skill-tag">InDesign</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projets">
+  <div class="section-inner">
+    <div class="section-tag">Portfolio</div>
+    <h2 class="sec-title">Mes projets</h2>
+    <p class="sec-sub">Une sélection de réalisations en design graphique et photographie.</p>
+    <div class="proj-filter">
+      <button class="filter-btn active" onclick="filterProj(this,'tous')">Tous</button>
+      <button class="filter-btn" onclick="filterProj(this,'identite')">Identité</button>
+      <button class="filter-btn" onclick="filterProj(this,'print')">Print</button>
+      <button class="filter-btn" onclick="filterProj(this,'packaging')">Packaging</button>
+      <button class="filter-btn" onclick="filterProj(this,'photo')">Photographie</button>
+    </div>
+    <div class="proj-grid">
+      <div class="proj-card" data-cat="print">
+        <div class="proj-thumb" style="background:linear-gradient(135deg,#1a0e05,#3d2008)">
+          <span>📋</span>
+          <div class="proj-thumb-label">Innov Immobilier</div>
+        </div>
+        <div class="proj-body">
+          <h3>Dépliant 3 volets — La Conciergerie</h3>
+          <p>Conception d'un dépliant tri-volet pour les services de mobilité et conciergerie.</p>
+          <span class="proj-cat">Print</span>
+        </div>
+      </div>
+      <div class="proj-card" data-cat="identite">
+        <div class="proj-thumb" style="background:linear-gradient(135deg,#05101a,#082040)">
+          <span>📁</span>
+          <div class="proj-thumb-label">Innoplaza Appart'Hôtel</div>
+        </div>
+        <div class="proj-body">
+          <h3>Paquette &amp; Catalogue — Innoplaza</h3>
+          <p>Identité éditoriale complète pour la 1ère marque africaine d'appart-hôtel.</p>
+          <span class="proj-cat">Identité</span>
+        </div>
+      </div>
+      <div class="proj-card" data-cat="identite">
+        <div class="proj-thumb" style="background:linear-gradient(135deg,#0a140a,#1a3010)">
+          <span>🏢</span>
+          <div class="proj-thumb-label">Vivendis Habitat</div>
+        </div>
+        <div class="proj-body">
+          <h3>Identité complète — Vivendis Habitat</h3>
+          <p>Paquette, flyers, tee-shirts, cartes de visite, panneaux publicitaires.</p>
+          <span class="proj-cat">Identité</span>
+        </div>
+      </div>
+      <div class="proj-card" data-cat="packaging">
+        <div class="proj-thumb" style="background:linear-gradient(135deg,#1a0505,#3d1010)">
+          <span>📦</span>
+          <div class="proj-thumb-label">ACIPAC</div>
+        </div>
+        <div class="proj-body">
+          <h3>Packaging produits — ACIPAC</h3>
+          <p>Emballages mouchoirs Celly, boîtes stylos Privilège, sacs kraft baguette.</p>
+          <span class="proj-cat">Packaging</span>
+        </div>
+      </div>
+      <div class="proj-card" data-cat="print">
+        <div class="proj-thumb" style="background:linear-gradient(135deg,#1a1005,#3d2a08)">
+          <span>🏆</span>
+          <div class="proj-thumb-label">ACIPAC — Campagne</div>
+        </div>
+        <div class="proj-body">
+          <h3>Panneaux publicitaires — ACIPAC</h3>
+          <p>Campagnes panneaux grand format pour Privilège+, Celly, rentrée scolaire.</p>
+          <span class="proj-cat">Print</span>
+        </div>
+      </div>
+      <div class="proj-card" data-cat="photo">
+        <div class="proj-thumb" style="background:linear-gradient(135deg,#0d0518,#2a0840)">
+          <span>🎤</span>
+          <div class="proj-thumb-label">MCM — FEMUA 15</div>
+        </div>
+        <div class="proj-body">
+          <h3>Reportage photo — FEMUA 15</h3>
+          <p>Couverture photographique d'un grand festival de musique ivoirien.</p>
+          <span class="proj-cat">Photographie</span>
+        </div>
+      </div>
+      <div class="proj-card" data-cat="photo">
+        <div class="proj-thumb" style="background:linear-gradient(135deg,#100a05,#2d2008)">
+          <span>🏠</span>
+          <div class="proj-thumb-label">Photographie immobilière</div>
+        </div>
+        <div class="proj-body">
+          <h3>Photo architecture &amp; intérieure</h3>
+          <p>Reportages pour Innoplaza et Vivendis — villas, appartements, espaces de vie.</p>
+          <span class="proj-cat">Photographie</span>
+        </div>
+      </div>
+      <div class="proj-card" data-cat="identite">
+        <div class="proj-thumb" style="background:linear-gradient(135deg,#080d14,#101e2e)">
+          <span>✨</span>
+          <div class="proj-thumb-label">Luc-Bri · V-Wood · S.I.C.T.O</div>
+        </div>
+        <div class="proj-body">
+          <h3>Logos &amp; cartes de visite</h3>
+          <p>Création de logo Luc-Bri, carte de visite V-Wood Concept, S.I.C.T.O.</p>
+          <span class="proj-cat">Identité</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-inner">
+    <div class="section-tag">Offre</div>
+    <h2 class="sec-title">Mes services</h2>
+    <p class="sec-sub">Du conseil à la livraison finale, je prends en charge votre projet de A à Z.</p>
+    <div class="srv-grid">
+      <div class="srv-card">
+        <div class="srv-icon">◈</div>
+        <h3>Identité visuelle</h3>
+        <p>Logo, charte graphique, système visuel cohérent pour votre marque.</p>
+      </div>
+      <div class="srv-card">
+        <div class="srv-icon">✦</div>
+        <h3>Print &amp; Édition</h3>
+        <p>Dépliants, catalogues, brochures, affiches, panneaux publicitaires.</p>
+      </div>
+      <div class="srv-card">
+        <div class="srv-icon">⬡</div>
+        <h3>Packaging</h3>
+        <p>Conception d'emballages attractifs et professionnels pour vos produits.</p>
+      </div>
+      <div class="srv-card">
+        <div class="srv-icon">◉</div>
+        <h3>Réseaux sociaux</h3>
+        <p>Visuels, flyers digitaux, banners et contenus pour vos pages.</p>
+      </div>
+      <div class="srv-card">
+        <div class="srv-icon">📷</div>
+        <h3>Photographie</h3>
+        <p>Reportages événements, photos immobilières, portraits professionnels.</p>
+      </div>
+      <div class="srv-card">
+        <div class="srv-icon">🎯</div>
+        <h3>Goodies &amp; PLV</h3>
+        <p>Stylos, tee-shirts, casquettes, sacs — déclinés aux couleurs de votre marque.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-inner">
+    <div class="contact-box">
+      <div class="section-tag" style="justify-content:center;margin-bottom:1rem">Contact</div>
+      <h2>Travaillons ensemble</h2>
+      <p>Un projet en tête ? Une mission freelance, un poste à pourvoir ?<br>Je suis disponible et prêt à créer quelque chose d'unique avec vous.</p>
+      <div class="contact-links">
+        <a class="c-link c-link-phone" href="tel:+2250151438363">📞 +225 01 51 438 363</a>
+        <a class="c-link" href="https://linkedin.com" target="_blank">💼 LinkedIn</a>
+        <a class="c-link" href="https://behance.net" target="_blank">🎨 Behance</a>
+        <a class="c-link" href="https://facebook.com" target="_blank">📘 Facebook</a>
+      </div>
+      <div class="availability">Disponible pour nouvelles opportunités — 2026</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 <span>Dacoury-Tabley Joseph Romaric</span> — Designer Graphique &amp; Photographe · Abidjan, Côte d'Ivoire
+</footer>
+
+<script>
+function filterProj(btn, cat) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.proj-card').forEach(card => {
+    if (cat === 'tous' || card.dataset.cat === cat) {
+      card.style.display = 'block';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+document.querySelectorAll('nav a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({behavior:'smooth'}); }
+  });
+});
+</script>
+</body>
+</html>
